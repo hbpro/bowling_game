@@ -1,6 +1,6 @@
-package au.com.dius.business;
+package au.com.bowling.business;
 
-import au.com.dius.data.ScoresModel;
+import au.com.bowling.data.ScoresModel;
 import org.junit.Test;
 
 import static org.junit.Assert.assertEquals;

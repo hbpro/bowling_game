@@ -1,4 +1,4 @@
-package au.com.dius.data;
+package au.com.bowling.data;
 
 public enum FrameType {
     NOT_PLAYED,

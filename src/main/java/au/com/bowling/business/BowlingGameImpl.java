@@ -1,24 +1,24 @@
-package au.com.dius.business;
+package au.com.bowling.business;
 
-import au.com.dius.business.exceptions.EndOfGameException;
-import au.com.dius.business.exceptions.MoreThanTenPinsException;
-import au.com.dius.business.exceptions.NegativePinException;
-import au.com.dius.business.exceptions.SumOfFrameMoreThanTenPinsException;
-import au.com.dius.data.FrameType;
-import au.com.dius.data.ScoresModel;
+import au.com.bowling.business.exceptions.EndOfGameException;
+import au.com.bowling.business.exceptions.MoreThanTenPinsException;
+import au.com.bowling.business.exceptions.NegativePinException;
+import au.com.bowling.business.exceptions.SumOfFrameMoreThanTenPinsException;
+import au.com.bowling.data.FrameType;
+import au.com.bowling.data.ScoresModel;
 
 /**
- * <b>DiusBowlingGame Class</b>
+ * <b>BowlingGameImpl Class</b>
  *
  * Implements the Bowling interface
  */
 
-public class DiusBowlingGame implements BowlingGame{
+public class BowlingGameImpl implements BowlingGame{
 
     private ScoresModel scoresModel;
     private ScoreCalculator scoreCalculator;
 
-    public DiusBowlingGame(ScoresModel scoresModel, ScoreCalculator scoreCalculator){
+    public BowlingGameImpl(ScoresModel scoresModel, ScoreCalculator scoreCalculator){
         this.scoresModel = scoresModel;
         this.scoreCalculator = scoreCalculator;
     }

@@ -1,8 +1,8 @@
-package au.com.dius.presentation;
+package au.com.bowling.presentation;
 
-import au.com.dius.business.BowlingGame;
-import au.com.dius.business.DependencyManager;
-import au.com.dius.data.ScoresModel;
+import au.com.bowling.business.BowlingGame;
+import au.com.bowling.business.DependencyManager;
+import au.com.bowling.data.ScoresModel;
 import org.junit.Test;
 import static org.junit.Assert.assertEquals;
 
@@ -19,7 +19,7 @@ public class GamePresenterTest {
     ScoresModel scoresModel = dependencyManager.getScoreModel();
 
     /**
-     * Tests the au.com.dius.presentation of the current state of the game
+     * Tests the au.com.bowling.presentation of the current state of the game
      */
     @Test
     public void testScoreboardString(){

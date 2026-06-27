@@ -1,4 +1,4 @@
-package au.com.dius.business.exceptions;
+package au.com.bowling.business.exceptions;
 
 /**
  * <b>SumOfFrameMoreThanTenPinsException</b>

@@ -1,6 +1,6 @@
-package au.com.dius.data;
+package au.com.bowling.data;
 
-import au.com.dius.business.DependencyManager;
+import au.com.bowling.business.DependencyManager;
 import org.junit.Test;
 
 import static org.junit.Assert.assertEquals;
