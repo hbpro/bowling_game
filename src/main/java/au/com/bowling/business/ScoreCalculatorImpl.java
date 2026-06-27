@@ -1,17 +1,17 @@
-package au.com.dius.business;
+package au.com.bowling.business;
 
-import au.com.dius.data.FrameType;
-import au.com.dius.data.ScoresModel;
+import au.com.bowling.data.FrameType;
+import au.com.bowling.data.ScoresModel;
 
 /**
- * <b>DiusScoreCalculator Class</b>
+ * <b>ScoreCalculatorImpl Class</b>
  *
  * implements the prototype of required methods to calculate score based on the
  * current frame status
  */
-public class DiusScoreCalculator implements ScoreCalculator{
+public class ScoreCalculatorImpl implements ScoreCalculator{
     private ScoresModel scoresModel;
-    public DiusScoreCalculator(ScoresModel scoresModel){
+    public ScoreCalculatorImpl(ScoresModel scoresModel){
         this.scoresModel = scoresModel;
     }
 

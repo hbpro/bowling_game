@@ -1,17 +1,17 @@
-package au.com.dius.presentation;
+package au.com.bowling.presentation;
 
-import au.com.dius.business.BowlingGame;
-import au.com.dius.data.ScoresModel;
+import au.com.bowling.business.BowlingGame;
+import au.com.bowling.data.ScoresModel;
 
 /**
- * <b>DiusGamePresenter</b>
+ * <b>GamePresenterImpl</b>
  *
  * This class implements GamePresenter interface to stringify the current state of the game
  */
-public class DiusGamePresenter implements GamePresenter{
+public class GamePresenterImpl implements GamePresenter{
     private ScoresModel scoresModel;
     private BowlingGame bowlingGame;
-    public DiusGamePresenter(ScoresModel scoresModel, BowlingGame bowlingGame){
+    public GamePresenterImpl(ScoresModel scoresModel, BowlingGame bowlingGame){
         this.bowlingGame = bowlingGame;
         this.scoresModel = scoresModel;
     }

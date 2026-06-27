@@ -1,4 +1,4 @@
-package au.com.dius.business;
+package au.com.bowling.business;
 
 /**
  * <b>BowlingGame Interface</b>

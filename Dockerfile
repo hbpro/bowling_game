@@ -5,13 +5,13 @@ LABEL maintainer="hbpro2001@gmail.com"
 
 #set environment properties for jvm configuration
 ENV JAVA_OPTS '-Xmx256m -Xms256m'
-ENV DIUS_BOWLING_GAME_HOME '/usr/src/app/dius_bowling_game'
+ENV BOWLING_GAME_HOME '/usr/src/app/bowling_game'
 
 # set configurable user group
-ARG UNAME=dius
+ARG UNAME=bowling
 ARG UID=860
 ARG GID=860
-ARG USER_HOME=/usr/src/app/dius_bowling_game
+ARG USER_HOME=/usr/src/app/bowling_game
 
 # create directories and set permissions
 RUN mkdir -p -m a=rwx $USER_HOME/resources
@@ -33,7 +33,7 @@ WORKDIR $USER_HOME
 USER $UNAME
 
 # copy app contents
-COPY --chown=860:860 target/dius-bowling-1.jar $USER_HOME
+COPY --chown=860:860 target/bowling-game-1.jar $USER_HOME
 
 # entrypoint script
-ENTRYPOINT exec java $JAVA_OPTS -jar dius-bowling-1.jar
+ENTRYPOINT exec java $JAVA_OPTS -jar bowling-game-1.jar

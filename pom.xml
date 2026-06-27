@@ -4,8 +4,8 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>au.com.dius</groupId>
-    <artifactId>dius_bowling</artifactId>
+    <groupId>au.com.bowling</groupId>
+    <artifactId>bowling_game</artifactId>
     <version>1</version>
     <build>
         <plugins>
@@ -16,13 +16,13 @@
                 <configuration>
                     <archive>
                         <manifest>
-                            <mainClass>au.com.dius.Driver</mainClass>
+                            <mainClass>au.com.bowling.Driver</mainClass>
                         </manifest>
                     </archive>
                     <descriptorRefs>
                         <descriptorRef>jar-with-dependencies</descriptorRef>
                     </descriptorRefs>
-                    <finalName>dius-bowling-1</finalName>
+                    <finalName>bowling-game-1</finalName>
                     <appendAssemblyId>false</appendAssemblyId>
                 </configuration>
                 <executions>

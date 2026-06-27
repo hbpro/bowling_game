@@ -1,8 +1,8 @@
-package au.com.dius;
+package au.com.bowling;
 
-import au.com.dius.business.*;
-import au.com.dius.business.exceptions.EndOfGameException;
-import au.com.dius.presentation.GamePresenter;
+import au.com.bowling.business.*;
+import au.com.bowling.business.exceptions.EndOfGameException;
+import au.com.bowling.presentation.GamePresenter;
 
 import java.util.Scanner;
 import java.util.logging.Level;
@@ -11,7 +11,7 @@ import java.util.logging.Logger;
 /**
  * <b>Driver</b>
  *
- * This class is the driver of diusBowlingGame simulator
+ * This class is the driver of the bowlingGame simulator
  * It will use the DependencyManager class to retrieve bowlingGame and gamePresenter
  * instances. Then it reads rolls from input and calculates the score
  */

@@ -1,4 +1,4 @@
-package au.com.dius.presentation;
+package au.com.bowling.presentation;
 
 /**
  * <b>GamePresenter</b>

@@ -1,8 +1,8 @@
-package au.com.dius.business;
+package au.com.bowling.business;
 
-import au.com.dius.data.ScoresModel;
-import au.com.dius.presentation.DiusGamePresenter;
-import au.com.dius.presentation.GamePresenter;
+import au.com.bowling.data.ScoresModel;
+import au.com.bowling.presentation.GamePresenterImpl;
+import au.com.bowling.presentation.GamePresenter;
 
 /**
  * <b>DependencyManager</b>
@@ -14,13 +14,13 @@ public class DependencyManager {
     private ScoresModel scoresModel;
     private ScoreCalculator scoreCalculator;
     private BowlingGame bowlingGame;
-    private DiusGamePresenter gamePresenter;
+    private GamePresenterImpl gamePresenter;
     
     public DependencyManager(){
         scoresModel = ScoresModel.getScoresModel();
-        scoreCalculator = new DiusScoreCalculator(scoresModel);
-        bowlingGame = new DiusBowlingGame(scoresModel, scoreCalculator);
-        gamePresenter = new DiusGamePresenter(scoresModel, bowlingGame);
+        scoreCalculator = new ScoreCalculatorImpl(scoresModel);
+        bowlingGame = new BowlingGameImpl(scoresModel, scoreCalculator);
+        gamePresenter = new GamePresenterImpl(scoresModel, bowlingGame);
     }
 
     /**

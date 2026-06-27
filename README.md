@@ -1,4 +1,4 @@
-#dius-bowling-game
+#bowling-game
 
 ## Packaging using Maven
 Use the following commands to package the solution and make Jar file:
@@ -18,18 +18,18 @@ mvn test
 After packaging the solution, you can simply run it with java, passing the class path:
 
 ```
-java -cp target/dius-bowling-1.jar au.com.dius.Driver
+java -cp target/bowling-game-1.jar au.com.bowling.Driver
 ```
 
 ## Running using Docker
-Firstly make the assembly jar (dius-bowling-1.jar) and then build the image using the following command:
+Firstly make the assembly jar (bowling-game-1.jar) and then build the image using the following command:
 ```
-docker build -t dius-bowling-game .
+docker build -t bowling-game .
 ```
 
 Then run the docker image:
 ```
-docker run -it --rm  dius-bowling-game
+docker run -it --rm  bowling-game
 ```
 
 
