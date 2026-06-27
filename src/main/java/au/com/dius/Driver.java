@@ -23,15 +23,16 @@ public class Driver {
         BowlingGame bowlingGame = dependencyManager.getBowlingGame();
         GamePresenter gamePresenter = dependencyManager.getGamePresenter();
 
+        Scanner in = new Scanner(System.in);
         while (true){
             logger.log(Level.INFO, "Roll: ");
-            Scanner in = new Scanner(System.in);
             int num = in.nextInt();
             try {
                 bowlingGame.roll(num);
                 logger.log(Level.INFO, gamePresenter.getGameScoreboard());
             }
             catch (EndOfGameException e){
+                logger.log(Level.INFO, gamePresenter.getGameScoreboard());
                 logger.log(Level.INFO, e.getMessage());
                 break;
             }

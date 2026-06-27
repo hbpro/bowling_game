@@ -87,7 +87,10 @@ public class DiusBowlingGame implements BowlingGame{
                 (scoresModel.attemptsScore[scoresModel.currentAttempt] +
                         scoresModel.attemptsScore[scoresModel.currentAttempt - 1] < 10) &&
                 noOfPins != 10){
-            scoresModel.currentAttempt = ScoresModel.maxNumOfAttempts;
+            throw new EndOfGameException();
+        }
+        if(scoresModel.currentAttempt == ScoresModel.maxNumOfAttempts - 1){
+            throw new EndOfGameException();
         }
     }
 
